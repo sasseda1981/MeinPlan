@@ -1,0 +1,7 @@
+MeinPlan – Installation
+1. ZIP entpacken. index.html kann am Computer als Vorschau geöffnet werden.
+2. Für die iPad-Installation alle Dateien gemeinsam auf einem statischen HTTPS-Webhosting veröffentlichen (z. B. GitHub Pages). Kein Anwendungsserver nötig.
+3. Die veröffentlichte URL in Safari auf dem iPad öffnen. Teilen > Zum Home-Bildschirm > Hinzufügen.
+4. App online einmal öffnen, damit der Offline-Cache eingerichtet wird.
+5. Aufgaben bleiben lokal. Regelmäßig Einstellungen > Datensicherung exportieren verwenden. Löschen von Websitedaten kann Aufgaben entfernen.
+Wiederholungen: Beim Abhaken entsteht der nächste Termin. Alle 4 Wochen bedeutet 28 Tage, nicht monatlich. Automatisches Verschieben geschieht beim Öffnen, nicht im Hintergrund.
